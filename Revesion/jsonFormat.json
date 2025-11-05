@@ -1,0 +1,10 @@
+{
+    "name": "ashish",
+    "age": 19,
+    "male": true,
+    "branch": "ai&ml",
+    "core": {
+        "cs": "student",
+        "ai": "student"
+    }
+}

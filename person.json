@@ -1,0 +1,11 @@
+{
+    "name": "Jhone",
+    "age": 30,
+    "city": "newyork",
+    "hasChildere": false,
+    "titles": [
+        "engineer",
+        "programmer"
+    ]
+}
+
